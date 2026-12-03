@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE: 09/10/2026
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,34 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+Step 1:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+* Select the XY plane.
+* Draw  a rectangle of height 120 mm on both sides of the y axix.
+* Now draw the circle of diameter of 220 mm above the rectangle.
+* Now cut the outer portion using the trim option.
+* It will form a perfect structure.
+<img width="1012" height="597" alt="Screenshot 2026-12-01 221404" src="https://github.com/user-attachments/assets/73031edd-53be-48dd-9d14-5baa77463f29" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+Step 2:
 
-5.	Use inspect feature to measure the dimensions of sketch.
+* Now select the top view
+* on the either side of the previous part draw a circle of diameter of 40 mm
+* draw another big circle with the same centre as the small circle with diameter 120 mm
+* draw a line from the previous part to the circle.click the tangent option to join both the circle and the previous part.
+* Now using trim option cut the unwanted part .it will form a complete structure.
+<img width="866" height="501" alt="Screenshot 2026-12-01 221441" src="https://github.com/user-attachments/assets/669bd9ba-7f4b-4a52-ad2e-b896fbeeb3ea" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+Step 3:
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+* Now extrude the finished sketch.
+* To mirror, select the required objects to be mirrored and also the plane
+* By clicking finish,the required structured will be constructed.
 
 ## OUTPUT:
+<img width="1095" height="575" alt="Screenshot 2026-12-03 211856" src="https://github.com/user-attachments/assets/9271540d-bdb4-4ae4-ae81-47acdab3e053" />
+<img width="945" height="665" alt="Screenshot 2026-12-04 002407" src="https://github.com/user-attachments/assets/aa92ba03-13ba-451b-ba97-7a54f5b27341" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
